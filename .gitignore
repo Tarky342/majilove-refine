@@ -1,4 +1,9 @@
-AI/
+AI/*
+!AI/AGENTS.md
+!AI/DESIGN.md
+!AI/FLOWCHART.mmd
+!AI/PROJECT_REPORT.md
+!AI/README.md
 .dev.vars
 .env
 dist/
